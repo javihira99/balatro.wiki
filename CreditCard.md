@@ -1,9 +1,9 @@
-Tarjeta de Crédito:
-Endeuda hasta -$20.
+# Credit Card:
+## Endeuda hasta -$20.
 
-Sinergias:
+### Sinergias:
 
-Barajas:
+# Barajas:
 La baraja Golden Needle Challenge empieza con esta carta.
 La Baraja Verde no genera intereses, así que puedes endeudarte fácilmente.
 
