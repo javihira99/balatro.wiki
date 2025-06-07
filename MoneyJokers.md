@@ -4,7 +4,7 @@
 
 <ol>
   <li><a href="https://github.com/javihira99/balatro/wiki/CreditCard">Credit Card</a></li>
-  <li><a href="https://github.com/javihira99/balatro/wiki/CreditCard">Delayed Gratification </a></li>
+  <li><a href="https://github.com/javihira99/balatro/wiki/Delayed Gratification">Delayed Gratification </a></li>
 </ol>
 
 
