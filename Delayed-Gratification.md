@@ -1,13 +1,12 @@
-Delayed Gratification(common yoker):
-Earn $2 per discard if no discards are used by end of the round
+# Delayed Gratification: <br> Earn $2 per discard if no discards are used by end of the round
 
-decks sinerges:
+## decks sinerges:
 
 green deck: con el green deck al descartar, da $1 peso por cada descarte no usado.
 red Deck, agrega un descarte mas por lo tanto da $2 pesos mas.
 Painted Deck: el +2 tamaño de mano ayuda a no usar descartes.
 
-decks anti-sinerges:
+## decks anti-sinerges:
 
 el Black deck lo complica un poco por tener menos manos.
 
@@ -18,20 +17,20 @@ Merry Andy agrega 3 descartes, una ayuda super buena.
 Green Joker, gana +1 mult por jugar, y te castiga con -1 por descartar.
 Drunkard agrega un descarte mas.
 
-Jokers anti-sinerges:
+## Jokers anti-sinerges:
 
 Mystic Summit:+15 por tener 0 descartes, es lo contrario a lo que quiere esta carta.
 Burglar te da muchas mano, pero te quita los descartes.
 
 
-Vouchers sinerges:
+## Vouchers sinerges:
 Wasteful y Recyclomancy, ambos otorgan +1 descarte que aumenta mucho mas el dinero
 
 Vouchers anti-sinerges
 
 Petroglyph quita un descarte, lo que hace ganar , menos dinero, aunque puedes vajar de anti.
 
-Blinds:
+## Blinds:
 
 The Water:
 Start with 0 discards
