@@ -3,8 +3,8 @@
 ## Sinergias:
 
 # Barajas:
-La baraja Golden Needle Challenge empieza con esta carta.
-La Baraja Verde no genera intereses, así que puedes endeudarte fácilmente.
+## La baraja Golden Needle Challenge empieza con esta carta. <br>
+## La Baraja Verde no genera intereses, así que puedes endeudarte fácilmente.
 
 # Comodines:
 
