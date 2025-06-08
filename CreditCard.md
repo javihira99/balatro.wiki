@@ -8,7 +8,7 @@ La Baraja Verde no genera intereses, así que puedes endeudarte fácilmente.
 
 # Comodines:
 
-[Vagabond](http://github.com/javihira99/balatro/wiki/Home/Vagabond) crea una carta de tarot si andas corto de dinero, lo que te beneficia con las lecturas de tarot por estar endeudado.
+[Vagabond](http://github.com/javihira99/balatro/wiki/Vagabond) crea una carta de tarot si andas corto de dinero, lo que te beneficia con las lecturas de tarot por estar endeudado.
 Las tarjetas de crédito se acumulan entre sí; con 2 tarjetas de crédito, el límite de deuda será de -$40, y así sucesivamente.
 
 # Ciegas:
