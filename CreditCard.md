@@ -4,7 +4,7 @@
 
 # Barajas:
 ## La baraja Golden Needle Challenge empieza con esta carta. <br>
-## La Baraja Verde no genera intereses, así que puedes endeudarte fácilmente.
+#### La Baraja Verde no genera intereses, así que puedes endeudarte fácilmente.
 
 # Comodines:
 
