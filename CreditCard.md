@@ -9,8 +9,8 @@ Endeuda hasta -$20.
 
 ### Comodines
 
-[Vagabond](http://github.com/javihira99/balatro/wiki/Vagabond) crea una carta de tarot si andas corto de dinero, lo que te beneficia con las lecturas de tarot por estar endeudado.  
-Las tarjetas de crédito se acumulan entre sí; con 2 tarjetas de crédito, el límite de deuda será de -$40, y así sucesivamente.
+[Vagabond](http://github.com/javihira99/balatro/wiki/Vagabond) crea una carta de tarot si tienes poco dinero, lo que te beneficia con tarots por estar endeudado.  
+Las Credit Cards se acumulan entre sí, con 2 tarjetas de crédito, el límite de deuda será de -$40, y así sucesivamente.
 
 ### Ciegas
 - **El Buey**: si juegas tu mano de póker más jugada, el dinero queda en 0, haciendo que la tarjeta de crédito sea útil.
