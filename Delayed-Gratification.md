@@ -1,46 +1,46 @@
-# Delayed Gratification: <br> Earn $2 per discard if no discards are used by end of the round
+# Delayed Gratification  
+Gana $2 por cada descarte que no hayas usado al final de la ronda.
 
-## decks sinerges:
+---
 
-green deck: con el green deck al descartar, da $1 peso por cada descarte no usado.
-red Deck, agrega un descarte mas por lo tanto da $2 pesos mas.
-Painted Deck: el +2 tamaño de mano ayuda a no usar descartes.
+## Sinergias
 
-## decks anti-sinerges:
+### Barajas
+- **Green Deck**: Gana $1 por cada descarte no usado gracias a su pasiva.
+- **Red Deck**: Otorga +1 descarte, lo que puede traducirse en $2 adicionales.
+- **Painted Deck**: El +2 tamaño de mano ayuda a no necesitar usar descartes.
 
-el Black deck lo complica un poco por tener menos manos.
+### Comodines (Jokers)
+- **Banner**: Recompensa con +30 fichas por cada descarte no usado.
+- **Merry Andy**: Agrega +3 descartes, ideal para esta carta.
+- **Green Joker**: Gana +1 mult por jugar sin descartar y penaliza con -1 por descartar.
+- **Drunkard**: Otorga +1 descarte adicional.
 
-Jokers sinerges:
+### Vouchers
+- **Wasteful** y **Recyclomancy**: Ambos dan +1 descarte, aumentando las ganancias.
 
-Banner, también te recompensa con 30 fichas por cada descarte faltante.
-Merry Andy agrega 3 descartes, una ayuda super buena.
-Green Joker, gana +1 mult por jugar, y te castiga con -1 por descartar.
-Drunkard agrega un descarte mas.
+---
 
-## Jokers anti-sinerges:
+## Anti-Sinergias
 
-Mystic Summit:+15 por tener 0 descartes, es lo contrario a lo que quiere esta carta.
-Burglar te da muchas mano, pero te quita los descartes.
+### Barajas
+- **Black Deck**: Tiene menor tamaño de mano, lo que obliga a descartar más.
 
+### Comodines (Jokers)
+- **Mystic Summit**: Da +15 mult si tienes 0 descartes al final; va en contra del uso de descartes.
+- **Burglar**: Aumenta mucho el tamaño de mano, pero reduce tus descartes, afectando negativamente esta carta.
 
-## Vouchers sinerges:
-Wasteful y Recyclomancy, ambos otorgan +1 descarte que aumenta mucho mas el dinero
+### Vouchers
+- **Petroglyph**: Reduce los descartes disponibles, por lo tanto se gana menos dinero.
 
-Vouchers anti-sinerges
+---
 
-Petroglyph quita un descarte, lo que hace ganar , menos dinero, aunque puedes vajar de anti.
+## Ciegas (Blinds)
 
-## Blinds:
+- **The Water**: Empiezas con 0 descartes → **no ganas nada** con Delayed Gratification.
+- **The Hook**: Descarta 2 cartas aleatorias cada vez que juegas una mano → obliga a descartar y rompe la condición.
 
-The Water:
-Start with 0 discards
+---
 
-este hace que no ganes nada de dinero +0$.
-
-The Hook:
-Discards 2 random cards held in hand after every played hand
-
-te fuerza a descartar obligatoriamente.
-
-
-obiamente hay mas sinergias con yokers que den hand size, y mas anti -sinerges con yoker que quieran descartar, pero dije los mas importantes
+## Notas adicionales
+Existen más sinergias con jokers que aumentan el **tamaño de mano**, y más anti-sinergias con jokers que **requieren o fuerzan descartes**, pero aquí se listan los más relevantes.
