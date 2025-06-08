@@ -1,45 +1,41 @@
-# Credit Card: <br> Endeuda hasta -$20.
+# Credit Card  
+Endeuda hasta -$20.
 
-## Sinergias:
+## Sinergias
 
-# Barajas:
-La baraja Golden Needle Challenge empieza con esta carta. <br>
-La Baraja Verde no genera intereses, así que puedes endeudarte fácilmente.
+### Barajas
+- La baraja **Golden Needle Challenge** empieza con esta carta.  
+- La **Baraja Verde** no genera intereses, así que puedes endeudarte fácilmente.
 
-# Comodines:
-
+### Comodines
 <a href="http://github.com/javihira99/balatro/wiki/Vagabond" target="_blank">
   <img src="https://github.com/user-attachments/assets/59ff4c61-84a5-4ca9-90f2-db674d22d050" alt="Vagabond" width="40" style="vertical-align: middle;">
 </a>
 [Vagabond](http://github.com/javihira99/balatro/wiki/Vagabond) crea una carta de tarot si andas corto de dinero, lo que te beneficia con las lecturas de tarot por estar endeudado.  
 Las tarjetas de crédito se acumulan entre sí; con 2 tarjetas de crédito, el límite de deuda será de -$40, y así sucesivamente.
 
+### Ciegas
+- **El Buey**: si juegas tu mano de póker más jugada, el dinero queda en 0, haciendo que la tarjeta de crédito sea útil.
+- **El Diente**: te quita hasta $5 si descartas 5 cartas en cada turno.
 
+### Espectrales
+- **Wraith** crea un comodín raro, a costa de dejar el dinero en 0, aunque con la tarjeta de crédito puedes bajar hasta -$20.
 
+---
 
+## Anti-Sinergias
 
-# Ciegas:
+### Barajas
+- El desafío **Rich Get Richer** es un problema para la tarjeta de crédito porque empieza con $100 en efectivo.
 
-Con la ciega principal, El Buey, si juegas tu mano de póker más jugada, el dinero queda en 0, lo que hace que la Tarjeta de Crédito sea útil en estos tiempos difíciles. El Diente te quita hasta $5 si descartas 5 cartas en cada turno.
+### Comodines
+- **Toro** convierte tu dinero en fichas.
+- **Bootstraps** convierte tu dinero /5 en +mult.
+- **To the Moon** convierte el 5% de tu dinero en intereses.
+  - Pero si estás endeudado, estos efectos no aplican bien.
 
-# Espectrales:
-Wraith crea un comodín raro, a costa de dejar el dinero en 0, aunque con la Tarjeta de Crédito el límite es de hasta -$20.
+### Cupones
+- **Seed Money** y **Money Tree** aumentan el límite de intereses, pero no sirven si tienes deuda.
 
-## Anti-Sinergias:
-
-Barajas:
-La baraja del desafío "Rich Get Richer" es un problema para la Tarjeta de Crédito porque empieza con $100 en efectivo.
-
-# Comodines:
-
-Toro añade tu dinero duplicado en Fichas y Bootstraps añade /5 a tu dinero en forma de +mult, pero la Tarjeta de Crédito quiere que seas pobre.
-
-To the Moon añade /5% de tu dinero actual a los intereses, aunque si tienes deudas no los ganarás.
-
-# Cupones:
-
-Tanto Seed Money como Money Tree aumentan el límite de intereses ganados, pero si tienes 0 o más deudas, no los ganarás.
-
-# Tarots:
-
-Hermit duplica el dinero, pero no puede duplicar $0.
+### Tarots
+- **Hermit** duplica tu dinero, pero no puede duplicar $0.
