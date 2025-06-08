@@ -6,17 +6,15 @@ Gana $2 por cada descarte que no hayas usado al final de la ronda.
 ## Sinergias
 
 ### Barajas
-## 🔴 **Descartes**
-
-- **Green Deck**: Gana $1 por cada 🔴 **Descartes** no usado gracias a su pasiva.  
-- **Red Deck**: Otorga +1 🔴 **Descartes**, lo que puede traducirse en $2 adicionales.  
-- **Painted Deck**: El +2 tamaño de mano ayuda a no necesitar usar 🔴 **Descartes**.
+- **Green Deck**: Gana $1 por cada descarte no usado gracias a su pasiva.
+- **Red Deck**: Otorga +1 descarte, lo que puede traducirse en $2 adicionales.
+- **Painted Deck**: El +2 tamaño de mano ayuda a no necesitar usar descartes.
 
 ### Comodines (Jokers)
-- **Banner**: Recompensa con +30 fichas por cada 🔴 **Descartes** no usado.  
-- **Merry Andy**: Agrega +3 🔴 **Descartes**, ideal para esta carta.  
-- **Green Joker**: Gana +1 mult por jugar sin 🔴 **Descartes** y penaliza con -1 por usarlos.  
-- **Drunkard**: Otorga +1 🔴 **Descartes** adicional.
+- **Banner**: Recompensa con +30 fichas por cada descarte no usado.
+- **Merry Andy**: Agrega +3 descartes, ideal para esta carta.
+- **Green Joker**: Gana +1 mult por jugar sin descartar y penaliza con -1 por descartar.
+- **Drunkard**: Otorga +1 descarte adicional.
 
 ### Vouchers
 - **Wasteful** y **Recyclomancy**: Ambos dan +1 descarte, aumentando las ganancias.
