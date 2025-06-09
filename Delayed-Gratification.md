@@ -1,6 +1,6 @@
 
 
-# Delayed Gratification  
+# Delayed Gratification  <br>
 Gana $2 por cada descarte que no hayas usado al final de la ronda.
 
 ---
