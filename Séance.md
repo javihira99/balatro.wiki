@@ -1,30 +1,41 @@
-🃏 Séance (Joker)
+## 🃏 Séance (Joker)
 
-If the poker hand is a Straight Flush, create a random Spectral card.
+**Effect:**  
+If the poker hand is a **Straight Flush**, create a random **Spectral card**.  
 (Must have room)
 
-Decks:
-Checkered Deck starts with 26 hearts and 26 spades, which helps you form Straight Flushes more easily.
+### 🃑 Decks
 
-Painted Deck, with its large hand size, makes it easier to find Straight Flushes.
+- **[Checkered Deck](Checkered-Deck)**  
+  Starts with 26 hearts and 26 spades, making Straight Flushes easier to form.
 
-Poker hands:
-Obviously, for the Spectral bonus, you should make a Straight Flush.
+- **[Painted Deck](Painted-Deck)**  
+  Large hand size helps in finding specific combinations like Straight Flushes.
 
-Jokers:
+- **[15 Minute City](15-Minute-City)**  
+  Starts with [Shortcut](Shortcut) as an Eternal Joker, greatly easing Straight construction.
 
-Shortcuts: Straights can have spaces between numbers, e.g., [1, 3, 4, 6, 7].
-Smeared Joker: Its effect is null in the Checkered Deck, but it converts everything into only two suits.
-Four Fingers: Straights and flushes are made with four, which makes straights easier to make.
+### ♠️ Poker Hands
 
-Devious Joker, 100 chips per Straight
-Crazy Joker, +12 mult per Straight
-Runner, gives 15 chips for each Straight achieved in this run
-The Order, x3 mult per Straight
+To trigger Séance, play a **Straight Flush** — five sequential cards of the same suit.
 
-Spectrals
-Sigil converts (your total hand size) cards into a single random suit, giving you a boost toward converting your deck to a single suit for Straight Flushes.
+### 🃏 Joker Synergies
 
-Tarots:
+- **[Shortcut](Shortcut)** – Allows broken straights.
+- **[Smeared Joker](Smeared-Joker)** – Reduces suits to two (redundant in Checkered Deck).
+- **[Four Fingers](Four-Fingers)** – Straights and flushes need only 4 cards.
+- **[Devious Joker](Devious-Joker)** – +100 chips per Straight.
+- **[Crazy Joker](Crazy-Joker)** – +12 mult per Straight.
+- **[Runner](Runner)** – +15 chips for every Straight played during the run.
+- **[The Order](The-Order)** – x3 mult for Straights.
 
-If you don't have the yoker cards I mentioned earlier, you can use the Star, Moon, Sun, and World tarots to convert your deck to a single suit.
+### 👻 Spectral Synergies
+
+- **[Sigil](Sigil)** – Converts your full hand to a single random suit, improving Flush/Flush Straight chances.
+
+### 🔮 Useful Tarots
+
+- **[The Star](The-Star)** – Converts 3 cards to hearts.
+- **[The Moon](The-Moon)** – Converts 3 cards to clubs.
+- **[The Sun](The-Sun)** – Converts 3 cards to diamonds.
+- **[The World](The-World)** – Converts 3 cards to spades.
