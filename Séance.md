@@ -1,7 +1,7 @@
 ## 🃏 Séance (Joker)
 
 **Effect:**  
-If the poker hand is a **Straight Flush**, create a random **Spectral card**.  
+If the poker hand is a **Straight Flush**, create a random [**Spectral card**](spectrals)  
 (Must have room)
 
 ### 🃑 Decks
