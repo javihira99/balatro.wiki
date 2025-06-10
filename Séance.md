@@ -35,7 +35,7 @@ To trigger Séance, play a **Straight Flush** — five sequential cards of the s
 
 ### 🔮 Useful Tarots
 
-- **[The Star](The-Star)** – Converts 3 cards to hearts.
+- **[The Star](The-Star)** – Converts 3 cards to diamonds.
 - **[The Moon](The-Moon)** – Converts 3 cards to clubs.
-- **[The Sun](The-Sun)** – Converts 3 cards to diamonds.
+- **[The Sun](The-Sun)** – Converts 3 cards to hearts.
 - **[The World](The-World)** – Converts 3 cards to spades.
