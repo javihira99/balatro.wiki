@@ -1,7 +1,7 @@
 ## 🃏 Sixth Sense (Joker)
 
 **Effect:**  
-If the **first hand of the round** is a **single 6**, destroy it and create a [Spectral card](http://github.com/javihira99/balatro/wiki/Spectral-Cards).  
+If the **first hand of the round** is a **single 6**, destroy it and create a [Spectral card](http://github.com/javihira99/balatro/wiki/spectrals).  
 *(Must have room)*
 
 ---
