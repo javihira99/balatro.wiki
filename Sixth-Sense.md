@@ -1,4 +1,4 @@
-## 🃏 Sixth Sense
+## 🃏 Sixth Sense (Joker)
 
 **Effect:**  
 If the **first hand of the round** is a **single 6**, destroy it and create a [Spectral card](http://github.com/javihira99/balatro/wiki/Spectral-Cards).  
@@ -6,45 +6,45 @@ If the **first hand of the round** is a **single 6**, destroy it and create a [S
 
 ---
 
-### 🔗 Synergies
+### 🔗 [Synergies](http://github.com/javihira99/balatro/wiki/Synergies)
 
 ---
 
-### 🃑 Decks
+### 🃑 [Decks](http://github.com/javihira99/balatro/wiki/Decks)
 
 - **[Red Deck](http://github.com/javihira99/balatro/wiki/Red-Deck)**  
-  Su efecto de **+1 discard** te ayuda a encontrar el 6 en la mano inicial.
+  Its **+1 discard** helps filter your hand to isolate a 6 early.
 
 - **[Abandoned Deck](http://github.com/javihira99/balatro/wiki/Abandoned-Deck)**  
-  Con **muy pocas cartas** y sin figuras, es más fácil encontrar el 6 rápidamente.
+  With **no face cards** and a **very small deck**, it's easier to draw a 6 quickly.
 
 ---
 
-### 🃏 Jokers
+### 🃏 [Jokers](http://github.com/javihira99/balatro/wiki/Jokers)
 
 - **[DNA](http://github.com/javihira99/balatro/wiki/DNA)**  
-  Copia la carta jugada. Si tiras un único 6, lo copia. El original se destruye, el clon queda.  
-  Esto crea un **bucle**, donde solo necesitas **encontrar el 6** para obtener un [Spectral card](http://github.com/javihira99/balatro/wiki/Spectral-Cards) en cada ronda.
+  Copies the card you play. If you play a single 6, DNA will copy it.  
+  The original 6 is destroyed by Sixth Sense, but the copy stays — enabling a **loop** to gain a [Spectral card](http://github.com/javihira99/balatro/wiki/Spectral-Cards) every round as long as you find a 6.
 
 - **[Drunkard](http://github.com/javihira99/balatro/wiki/Drunkard)** / **[Merry Andy](http://github.com/javihira99/balatro/wiki/Merry-Andy)**  
-  Ambos otorgan **más descartes**, lo cual facilita filtrar la mano hasta quedarte solo con el 6.
+  These Jokers provide **extra discards**, helping you dig for a solo 6 on the first hand.
 
 ---
 
-### 🔮 Tarots
+### 🔮 [Tarots](http://github.com/javihira99/balatro/wiki/Tarots)
 
 - **[The Hanged Man](http://github.com/javihira99/balatro/wiki/The-Hanged-Man)**  
-  Destruye cartas no deseadas, aumentando la posibilidad de encontrar un 6.
+  Destroys a card — use it to eliminate non-6s and increase your odds of drawing a 6.
 
 - **[Strength](http://github.com/javihira99/balatro/wiki/Strength)**  
-  Convierte todos los **5 en 6**, incrementando el número de 6s disponibles.
+  Converts all **5s into 6s**, increasing the number of valid targets in your deck.
 
 - **[Death](http://github.com/javihira99/balatro/wiki/Death)**  
-  Duplica un 6 y destruye otra carta del mazo, manteniéndolo limpio y centrado en la estrategia.
+  Duplicates a 6 and destroys another card. Great for multiplying your 6s while keeping your deck lean.
 
 ---
 
-### ♠️ Poker Hands
+### ♠️ [Poker Hand](http://github.com/javihira99/balatro/wiki/Poker-Hands)
 
-- La mano que activa el efecto debe ser una **High Card** con una sola carta: **un 6**.
-- No debe formar parte de ningún combo (par, flush, etc.).
+- The valid poker hand is a **High Card** consisting of **only one card**, and it must be a **6**.
+- Playing more than one card will **not trigger** Sixth Sense.
