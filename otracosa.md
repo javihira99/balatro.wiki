@@ -1,2 +1,2 @@
 # Yokers balatro
-en [balatro](http://github.com/javihira99/balatro/wiki/Home) hay mulyiplies yoker con habilidades diferentes, los [yokers de dinero](http://github.com/javihira99/balatro/wiki/MoneyJokers)
+En [balatro](http://github.com/javihira99/balatro/wiki/Home) hay mulyiplies yoker con habilidades diferentes, los [yokers de dinero](http://github.com/javihira99/balatro/wiki/MoneyJokers)
